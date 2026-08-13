@@ -1,8 +1,10 @@
+
+
 # zenhub-harvest-tools
 Adds a harvest "Track Time" button to zenhub pop-up windows
 
 ## Installation
-- Download [the repo](https://github.com/edisch/zenhub-harvest-tools/archive/master.zip)
+- Download [the repo](https://github.com/Auspicius/zenhub-harvest-tools/archive/master.zip)
 - Unzip the repo
 - Go to [chrome://extensions](chrome://extensions)
 - Enable developer mode
@@ -15,4 +17,3 @@ Adds a harvest "Track Time" button to zenhub pop-up windows
 
 
 ![screen shot 2018-02-05 at 12 20 04 am](https://user-images.githubusercontent.com/1893118/35778469-5c7929f8-0a0a-11e8-9a4e-9b4006d77e58.png)
-
